@@ -8,7 +8,7 @@
 > **Hướng dẫn đọc**
 > - **Tổng quan (2–5 phút)** — [README](README.md) trình bày phương pháp, công thức, kết quả chính và biểu đồ.
 > - **Quá trình nghiên cứu (30–45 phút)** — [Lịch sử nghiên cứu](RESEARCH_HISTORY.md) gồm 12 chương về giả thuyết, các hướng đã dừng (`S-08`, `X-446 Pythia-70m`), quyết định trước hạn nộp và phân tích sau cuộc thi.
-> - **Kiểm chứng và tái lập** — Xem [hướng dẫn tái lập](REPRODUCIBILITY.md), [tài liệu tham khảo](REFERENCES.md), [chương trình tổng hợp](X_FINAL_SUPER_01_pipeline.py), [mã nguồn](src/) và [bằng chứng thực nghiệm](evidence/).
+> - **Kiểm chứng và tái lập** — Xem [hướng dẫn tái lập](REPRODUCIBILITY.md), [tài liệu tham khảo](REFERENCES.md), [chương trình tổng hợp](X_FINAL_SUPER_01_pipeline.py), [mã nguồn tiêu biểu](src/), [mã nguồn gốc S-46 dự phòng](original_code/) (52 tệp gốc + hướng dẫn sử dụng) và [bằng chứng thực nghiệm](evidence/).
 
 ---
 
@@ -30,6 +30,13 @@ kaggle-s6e12-employee-attrition-branch1/
 │   ├── public_bank.py               # Kiểm tra nguồn dự đoán công khai
 │   ├── p11_own_stack.py             # Hồi quy logistic điều chuẩn trên 37 mô hình
 │   └── x602_smooth_auc.py           # Tối ưu AUC theo cặp bằng FFT và L-BFGS-B
+├── original_code/                   # Bản lưu dự phòng nguyên bản 52 tệp gốc của S-46
+│   ├── README.md                    # Giải thích vai trò từng tệp và hướng dẫn sử dụng
+│   ├── harness.py, build_kernel.py, full_main.py, gpt_main.py, tpu_main.py, combine.py, compare_blends.py
+│   ├── models/                      # Đủ 39 tệp mô hình gốc (x44 + 37 P-11 + x270 + x431 + x444)
+│   ├── public/                      # bank.py, stack_bank.py, robust.py
+│   ├── kernels/                     # x504_stack_x72.py (P-513), x602_meta.py (X-602)
+│   └── blends/P-11.json             # Tham số chuẩn P-11 (--fold-norm, --drop, 37 mô hình Own)
 ├── evidence/
 │   ├── KAGGLE_EVIDENCE.md           # Kết quả từ API Kaggle lúc 05:30 UTC ngày 01/01/2027
 │   ├── eda_report_results.json      # Tương quan và tỷ lệ nghỉ việc theo khoảng
