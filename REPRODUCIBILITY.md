@@ -1,18 +1,18 @@
-# Reproducibility Guide — Branch 1 (`mytivi268`)
+# Hướng dẫn tái lập thí nghiệm — Nhánh 1 (`mytivi268`)
 
-This document defines the exact environment, data sources, execution stages, and practical boundaries for reproducing the experiments in this repository.
+Tài liệu này mô tả môi trường, dữ liệu đầu vào, cách chạy từng giai đoạn và giới hạn khi tái lập kết quả.
 
-## 1. Environment & Dependencies
+## 1. Môi trường và thư viện
 
-- **Python:** `3.11+` / `3.12` (competition kernels ran on Kaggle Linux CPU/GPU/TPU and Google Colab T4).
-- **Core packages:** See [`requirements.txt`](requirements.txt) (`numpy`, `pandas`, `scipy`, `scikit-learn`, `lightgbm`, `xgboost`, `catboost`, `torch`, `transformers`).
-- **Fixed Cross-Validation Split:**
+- **Python** `3.11+` / `3.12`. Các thí nghiệm chạy trên Linux của Kaggle (CPU, GPU, TPU) và Google Colab T4.
+- **Thư viện chính** — Xem [`requirements.txt`](requirements.txt) (`numpy`, `pandas`, `scipy`, `scikit-learn`, `lightgbm`, `xgboost`, `catboost`, `torch`, `transformers`).
+- **Cách chia dữ liệu cố định cho kiểm định chéo**
   - `StratifiedKFold(n_splits=5, shuffle=True, random_state=42)` (`scikit-learn`).
-  - Verified fold-assignment SHA-256 digest: `6902f8a82c9da24ebd4280823384630cc2c9f31e99bdf0014affd8b3fc1c7e67`.
+  - Mã SHA-256 đã kiểm tra của bảng phân chia fold là `6902f8a82c9da24ebd4280823384630cc2c9f31e99bdf0014affd8b3fc1c7e67`.
 
-## 2. Data Acquisition (Not Committed to Git)
+## 2. Tải dữ liệu
 
-No competition data (`train.csv`, `test.csv`), model checkpoints, or row-level prediction matrices are stored in this repository.
+Kho mã nguồn không chứa `train.csv`, `test.csv`, trọng số mô hình đã lưu hay ma trận dự đoán theo từng dòng.
 
 ```bash
 mkdir -p data/orig
@@ -22,48 +22,48 @@ unzip -oq data/playground-series-s6e12.zip -d data
 kaggle datasets download -d uditjain13/employee-attrition-and-hr-analytics-2026 --unzip -p data/orig
 ```
 
-## 3. Stage-by-Stage Execution
+## 3. Chạy từng giai đoạn
 
-All core stages of Branch 1 are unified in [`X_FINAL_SUPER_01_pipeline.py`](X_FINAL_SUPER_01_pipeline.py) and also preserved individually in [`src/`](src/):
+[Chương trình tổng hợp](X_FINAL_SUPER_01_pipeline.py) hỗ trợ năm giai đoạn của Nhánh 1. Xem thêm [mã nguồn từng thành phần](src/).
 
-1. **Stage 1 — Quantitative EDA (`~10s` CPU):**
+1. **Phân tích khám phá dữ liệu định lượng (khoảng 10 giây trên CPU)**
    ```bash
    python3 X_FINAL_SUPER_01_pipeline.py eda \
      --train data/train.csv \
      --out evidence/eda_report_results.json
    ```
-   Reproduces every correlation and binned attrition rate in [`evidence/eda_report_results.json`](evidence/eda_report_results.json) (half-open intervals `[a, b)`, population std `ddof=0`, `Yes=1 / No=0`).
+   Lệnh này tính lại các hệ số tương quan và tỷ lệ nghỉ việc trong [kết quả EDA](evidence/eda_report_results.json), dùng khoảng nửa mở `[a, b)`, độ lệch chuẩn tổng thể `ddof=0` và mã hóa `Yes=1 / No=0`.
 
-2. **Stage 2 — Generative Tabular Causal LLMs (`2–4.5h` per order on T4 GPU):**
-   - GPT-2 Small (`X-470` orders `5005, 14014, 4004, 11011, 12012`):
+2. **Huấn luyện mô hình ngôn ngữ tự hồi quy trên dữ liệu dạng bảng (2–4,5 giờ cho mỗi thứ tự cột trên GPU T4)**
+   - GPT-2 Small (`X-470` với các thứ tự cột `5005, 14014, 4004, 11011, 12012`):
      ```bash
      python3 X_FINAL_SUPER_01_pipeline.py lm \
        --train data/train.csv --test data/test.csv \
        --orig data/orig/employee_attrition_hr_2026.csv \
        --model gpt2 --seed 4004 --fold 9 --out out/x470_4004_f9.npz
      ```
-   - DistilGPT2 (`X-444`, folds `0` and `1`):
+   - DistilGPT2 (`X-444`, fold `0` và `1`):
      ```bash
      python3 X_FINAL_SUPER_01_pipeline.py lm \
        --train data/train.csv --test data/test.csv \
        --orig data/orig/employee_attrition_hr_2026.csv \
        --model distilbert/distilgpt2 --seed 8008 --fold 0 --out out/x444_8008_f0.npz
      ```
-   - GPT-2 `s9009` on Kaggle TPU: [`src/x431_tpu_s9009.py`](src/x431_tpu_s9009.py).
+   - GPT-2 `s9009` trên Kaggle TPU: [`src/x431_tpu_s9009.py`](src/x431_tpu_s9009.py).
 
-3. **Stage 3 — `P-11 own` Ridge Logistic Stacker (`~2 min` CPU):**
+3. **Tổ hợp `P-11 own` bằng hồi quy logistic điều chuẩn L2 (khoảng 2 phút trên CPU)**
    ```bash
    python3 X_FINAL_SUPER_01_pipeline.py p11 \
      --input-root /path/to/oof_inputs --out-dir out/p11 --lam 0.0001
    ```
 
-4. **Stage 4 — `X-602` Smooth Pairwise AUC Meta-Stacker (`~15–25 min` CPU):**
+4. **Tối ưu AUC theo cặp với `X-602` (khoảng 15–25 phút trên CPU)**
    ```bash
    python3 X_FINAL_SUPER_01_pipeline.py x602 \
      --input-root /path/to/oof_inputs --out-dir out/x602 --ridge-init 0.001
    ```
 
-5. **Stage 5 — Final Probit Rank Blend `S-46 X-FINAL-SUPER-01` (`<5s` CPU):**
+5. **Kết hợp theo hạng bằng Probit cho `S-46 X-FINAL-SUPER-01` (dưới 5 giây trên CPU)**
    ```bash
    python3 X_FINAL_SUPER_01_pipeline.py blend \
      --test-ids data/test.csv \
@@ -75,8 +75,8 @@ All core stages of Branch 1 are unified in [`X_FINAL_SUPER_01_pipeline.py`](X_FI
      --out X-FINAL-SUPER-01.csv
    ```
 
-## 4. Reproducibility Boundaries (Honest Disclosure)
+## 4. Điều kiện và giới hạn tái lập
 
-- **Compute & Nondeterminism:** Training all `37` self-trained base models plus `6` GPT-2 column orders and `DistilGPT2` requires distributed GPU/TPU compute over multiple days; CUDA/TPU kernel nondeterminism may cause minor floating-point variance (`~1e-5` AUC) across hardware generations.
-- **Public Bank Dependency (`Track Public-assisted` only):** `Track Own` (`P-11 own`, `S-47`) is 100% self-contained without community OOF files. Reproducing `X-602` and `S-46` additionally requires downloading the openly licensed single-model public OOF datasets audited in [`evidence/public_bank_audit.csv`](evidence/public_bank_audit.csv) and filtering them via [`src/public_bank.py`](src/public_bank.py).
-- **Partial & Full-Data Components:** As documented in [`RESEARCH_HISTORY.md`](RESEARCH_HISTORY.md), `4/5` orders of `X-470` (`14014, 4004, 11011, 12012`) were trained on `100%` of `train.csv` (`fold 9`, no independent OOF), and `X-444` completed `2/5` folds (`8008.0, 8008.1`).
+- **Tài nguyên tính toán** — Huấn luyện 37 mô hình cơ sở, 6 thứ tự cột GPT-2 và DistilGPT2 cần nhiều ngày trên các GPU/TPU. Khác biệt phần cứng và tính không tất định của một số phép tính CUDA/TPU có thể làm AUC dao động khoảng `1e-5`.
+- **Đầu vào cho mô hình tổ hợp** — Nhánh tự huấn luyện (`P-11 own`, `S-47`) không dùng dự đoán của cộng đồng. Để chạy `p11`, cần chuẩn bị `bank.npz` chứa thông tin mẫu và fold cùng các tệp dự đoán OOF và test của 37 mô hình. `X-602` và `S-46` còn cần các nguồn dự đoán công khai có giấy phép mở. Xem [bảng kiểm toán](evidence/public_bank_audit.csv) và [mã xử lý nguồn dự đoán](src/public_bank.py).
+- **Phạm vi OOF** — Theo [lịch sử nghiên cứu](RESEARCH_HISTORY.md), 4/5 thứ tự cột của `X-470` (`14014, 4004, 11011, 12012`) dùng toàn bộ `train.csv` (`fold 9`) nên không có OOF độc lập. `X-444` hoàn thành 2/5 fold (`8008.0, 8008.1`).
