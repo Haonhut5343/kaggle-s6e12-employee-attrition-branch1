@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440">
 <rect width="900" height="440" fill="#ffffff" rx="8"/>
-<text x="450.0" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">Branch 1 (mytivi268): 12 Milestone Submissions — Public vs Private ROC-AUC</text>
-<text x="450.0" y="46" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">Separate Private tracks for Track Own (green) and Track Public-assisted (crimson); hollow circles show Public LB (20%)</text>
+<text x="450.0" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">Nhánh 1 (mytivi268) — ROC-AUC Public và Private tại 12 mốc</text>
+<text x="450.0" y="46" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">Điểm Private của nhánh tự huấn luyện (xanh) và nhánh có nguồn công khai (đỏ). Vòng tròn rỗng biểu thị điểm Public.</text>
 <line x1="80" y1="328.4" x2="865" y2="328.4" stroke="#e5e7eb" stroke-width="1"/>
 <text x="70" y="332.4" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0.8378</text>
 <line x1="80" y1="286.8" x2="865" y2="286.8" stroke="#e5e7eb" stroke-width="1"/>
@@ -81,10 +81,10 @@
 <text x="865.0" y="388" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1f2937">S-46</text>
 <text x="865.0" y="402" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6b7280">v8</text>
 <text x="444.8" y="182.2" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#047857">S-10 X-63 (0.83858)</text>
-<text x="657.3" y="111.3" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#047857">S-47 Own Peak (0.83894)</text>
-<text x="730.0" y="69.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">S-46 Final: 0.83898 (Rank 82)</text>
+<text x="657.3" y="111.3" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#047857">S-47 tự huấn luyện (0.83894)</text>
+<text x="730.0" y="69.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">S-46: 0.83898 (hạng 82)</text>
 <rect x="90" y="60" width="265" height="66" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
-<circle cx="104" cy="74" r="4.5" fill="#059669"/><text x="116" y="78" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937">Private LB — Track Own (100% self-trained)</text>
-<circle cx="104" cy="94" r="4.5" fill="#dc2626"/><text x="116" y="98" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937">Private LB — Track Public-assisted</text>
-<circle cx="104" cy="114" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/><text x="116" y="118" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937">Public LB (20% test)</text>
+<circle cx="104" cy="74" r="4.5" fill="#059669"/><text x="116" y="78" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937">Private — Tự huấn luyện</text>
+<circle cx="104" cy="94" r="4.5" fill="#dc2626"/><text x="116" y="98" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937">Private — Có nguồn công khai</text>
+<circle cx="104" cy="114" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/><text x="116" y="118" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937">Public (20% tập kiểm tra)</text>
 </svg>
