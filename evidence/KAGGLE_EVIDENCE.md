@@ -1,14 +1,14 @@
 # Bằng chứng Trích xuất Kaggle API — `playground-series-s6e12`
 
-- **Thời điểm truy xuất:** `2027-01-01T05:30Z` (sau khi đóng giải `2026-12-31T23:59Z` và công bố Private Leaderboard).
+- **Thời điểm truy xuất:** `2027-01-01T05:30Z` (sau khi đóng giải `2026-12-31T23:59Z` và công bố bảng xếp hạng Private).
 - **Tài khoản nộp bài:** `mytivi268` (`TeamId: 17531473`).
 - **Kết quả chính thức:** Hạng **`82 / 3,525`** (**Top `2.33%`**, ▲ `509`), bài chốt `S-46 X-FINAL-SUPER-01` đạt **Private `0.83898`** / **Public `0.83901`**.
 - **3 tệp xuất gốc lưu kèm:**
   1. [submissions.csv](submissions.csv) — toàn bộ `36` bài nộp của `mytivi268` (`ref`, `fileName`, `date`, `description`, `status`, `publicScore`, `privateScore`).
   2. [public_leaderboard.csv](public_leaderboard.csv) — bảng xếp hạng Public đầy đủ `3,525` đội.
-  3. [private_top20.csv](private_top20.csv) — Top 20 Private Leaderboard.
+  3. [private_top20.csv](private_top20.csv) — 20 đội dẫn đầu bảng xếp hạng Private.
 
-## 1. Thống kê Public Leaderboard (từ `public_leaderboard.csv`)
+## 1. Thống kê bảng xếp hạng Public (từ `public_leaderboard.csv`)
 
 - **Tổng số đội trên bảng xếp hạng:** `3,525`
 - **Số đội có điểm Public LB ≥ `0.845`:** `277`
@@ -18,9 +18,9 @@
 - **Vị trí của `mytivi268` trên Public LB:** Hạng **`591 / 3,525`** (`0.83901`, `36` bài nộp).
 - **Public LB #1:** `Ike Vayansky` (`0.84810` Public → `0.83923`, hạng 5 Private).
 
-## 2. Top 20 Private Leaderboard (từ `private_top20.csv`)
+## 2. 20 đội dẫn đầu bảng xếp hạng Private (từ `private_top20.csv`)
 
-| Hạng Private | TeamId | TeamName | SubmissionDate (UTC) | Private ROC AUC |
+| Hạng Private | Mã đội | Tên đội | Ngày nộp (UTC) | Private ROC AUC |
 |---:|---:|---|---|---:|
 | 1 | 17491355 | Ian Tomb | 2026-12-31 21:37:34 | `0.83952` |
 | 2 | 17607289 | Sigma | 2026-12-31 23:08:35 | `0.83934` |
