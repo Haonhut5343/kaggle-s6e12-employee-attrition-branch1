@@ -1,0 +1,35 @@
+source_dataset,accepted_p01,rejected_p01,licences,stage2_filter_note
+"(ours) S6E12 Pipeline + Test Your Feature, OOF lab (via dariushafshar/s6e12-oof-super-bank)",9,0,CC0-1.0,Retained in 348 clean bank
+abulrob/s6e12-artifacts (via dariushafshar/s6e12-oof-super-bank),21,0,CC0-1.0,Retained in 348 clean bank
+amanatar/s6e12-5fold-canonical-oof-bank,9,6,apache-2.0,Filtered in P-06 (regex drop: fold/distribution anomaly)
+amanatar/s6e12-5fold-canonical-oof-bank (via dariushafshar/s6e12-oof-super-bank),26,1,apache-2.0,Filtered in P-06 (regex drop: fold/distribution anomaly)
+aphoristicartist/s6e12-tabm-realmlp-oof (via dariushafshar/s6e12-oof-super-bank),5,0,CC0-1.0,Retained in 348 clean bank
+areebbb/s6e12-screened-ga2m-token-realmlp-oof (via dariushafshar/s6e12-oof-super-bank),27,0,CC0-1.0,Retained in 348 clean bank
+asteriospanoras/s6e12-starter-assets (via dariushafshar/s6e12-oof-super-bank),28,0,Apache 2.0 (Kaggle notebook default); CC0-1.0,Retained in 348 clean bank
+dhananjayk2609/s6e12-attrition-own-members (via dariushafshar/s6e12-oof-super-bank),5,0,CC0-1.0,Retained in 348 clean bank
+dimitriostsiakoulias/s6e12-attrition-oof-test-predictions (via dariushafshar/s6e12-oof-super-bank),26,0,CC0-1.0,Retained in 348 clean bank
+georgymamarin/s6e12-oof-test-predictions-16-models-one-split (via dariushafshar/s6e12-oof-super-bank),51,0,apache-2.0,Retained in 348 clean bank
+godofthunder2407/s6e12-lightgbm-ensemble (via dariushafshar/s6e12-oof-super-bank),3,0,MIT,Retained in 348 clean bank
+jinusun/s6e12-catboost-value-token-oof (via dariushafshar/s6e12-oof-super-bank),1,0,CC0-1.0,Retained in 348 clean bank
+jinusun/s6e12-generative-field-token-oof (via dariushafshar/s6e12-oof-super-bank),8,0,CC0-1.0,Retained in 348 clean bank
+jinusun/s6e12-pair-token-members-oof (via dariushafshar/s6e12-oof-super-bank),2,0,CC0-1.0,Retained in 348 clean bank
+masayakawamata/s6e12-gpt2-small-five-fold-predictions (via dariushafshar/s6e12-oof-super-bank),1,0,CC0-1.0,Retained in 348 clean bank
+megayak/s6e12-own-member-predictions (via dariushafshar/s6e12-oof-super-bank),16,0,CC0-1.0,Retained in 348 clean bank
+monya1/s6e12-diverse-members-oof-bank (via dariushafshar/s6e12-oof-super-bank),3,0,CC0-1.0,Retained in 348 clean bank
+monya1/s6e12-hpvte-own-v4-oof (via dariushafshar/s6e12-oof-super-bank),27,0,CC0-1.0,Retained in 348 clean bank
+next2060/s6e12-next2060-oof (via dariushafshar/s6e12-oof-super-bank),13,0,CC0-1.0,Partially filtered in P-06
+next2060/s6e12-oof-judge,3,1,apache-2.0,Partially filtered in P-06
+noir1112/s6e12-attrition-oof-and-test-prediction-bank,4,0,CC BY 4.0,Retained in 348 clean bank
+noir1112/s6e12-attrition-oof-and-test-prediction-bank (via dariushafshar/s6e12-oof-super-bank),4,0,Attribution 4.0 International (CC BY 4.0),Retained in 348 clean bank
+qiuqiuh/s6e12-gentf-surprise-oof-audit-bank (via dariushafshar/s6e12-oof-super-bank),26,0,CC0-1.0,Retained in 348 clean bank
+ramprasadatluri/s6e12-catboost-xgb-lgbm-oof-bank (via dariushafshar/s6e12-oof-super-bank),1,0,CC0-1.0,Retained in 348 clean bank
+sametsssx/s6e12-oof-bank-glmboost-token-te (via dariushafshar/s6e12-oof-super-bank),14,0,CC0-1.0,Partially filtered in P-06
+subodhdahal/s6e12-oof-18-models (via dariushafshar/s6e12-oof-super-bank),18,0,Attribution 4.0 International (CC BY 4.0),Filtered in P-06 (regex drop: fold/distribution anomaly)
+superduperspacezebra/s6e12-giraffe-pure-oof-bank,11,4,CC0-1.0,Partially filtered in P-06
+superduperspacezebra/s6e12-giraffe-pure-oof-bank (via dariushafshar/s6e12-oof-super-bank),19,0,CC0-1.0,Partially filtered in P-06
+superduperspacezebra/s6e12-hier-pvte-bpe-pmi-tabm-oof (via dariushafshar/s6e12-oof-super-bank),16,0,CC0-1.0,Partially filtered in P-06
+superduperspacezebra/s6e12-k32-fixed-order-gentf-oof (via dariushafshar/s6e12-oof-super-bank),5,0,CC0-1.0,Partially filtered in P-06
+superduperspacezebra/s6e12-k40-k42-exact-gentf-cat-oof (via dariushafshar/s6e12-oof-super-bank),8,0,CC0-1.0,Partially filtered in P-06
+vedant26s/s6e12-gpt2-fixed-order-oof,1,0,CC BY 4.0,Retained in 348 clean bank
+yekenot/ps-s6-e12-realmlp-pytabkit (via next2060/s6e12-oof-judge),1,0,apache-2.0,Partially filtered in P-06
+zhurunda/s6e12-attrition-oof-bank (via dariushafshar/s6e12-oof-super-bank),7,0,Attribution 4.0 International (CC BY 4.0),Retained in 348 clean bank

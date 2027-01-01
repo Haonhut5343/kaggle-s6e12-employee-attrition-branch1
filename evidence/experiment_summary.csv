@@ -1,0 +1,37 @@
+seq,sub_id,date_utc,track,milestone,description,oof_scope,oof_auc,public_lb,private_lb,priv_minus_pub
+1,S-02,2026-12-24,Own,v1,X-01 tree baseline blend,Full 5-fold,0.836531,0.83803,0.83771,-0.00032
+2,S-03,2026-12-24,Own,v2,V-02 7-model equal blend,Full 5-fold,0.836802,0.83827,0.83797,-0.00030
+3,S-04,2026-12-25,Own,v2,V-10 13-model bagged blend,Full 5-fold,0.836966,0.83838,0.83810,-0.00028
+4,S-05,2026-12-25,Own,v2,V-13 ridge stack 13 models + generative,Full 5-fold,0.837055,0.83859,0.83822,-0.00037
+5,S-06,2026-12-25,Own,v3,P-02 own 19 own models nested ridge stack,Full 5-fold,0.837095,0.83865,0.83827,-0.00038
+6,S-07,2026-12-25,Public-assisted,v3,P-04 own 21 + public 419 (unfiltered) ridge 0.003,Full 5-fold,0.837832,0.83888,0.83882,-0.00006
+7,S-09,2026-12-26,Public-assisted,v3,P-06 own 30 + cleaned public 348 ridge 0.001,Full 5-fold,0.837831,0.83887,0.83884,-0.00003
+8,S-10,2026-12-26,Own,v4,X-63 alone (generative transformer split tokens 4 nets),Full 5-fold,0.837280,0.83864,0.83858,-0.00006
+9,S-11,2026-12-26,Own,v4,P-07 own 31 own models + X-63,Full 5-fold,0.837493,0.83881,0.83867,-0.00014
+10,S-12,2026-12-26,Own,v4,P-09 own 35 own models + X-63 and X-64,Full 5-fold,0.837528,0.83882,0.83870,-0.00012
+11,S-13,2026-12-26,Own,v4,X-74 (X-63 full-data fold 9 12 nets),Full-data (no OOF),,0.83864,0.83861,-0.00003
+12,S-14,2026-12-27,Public-assisted,v4,P-10 own + X-71 (GPT-2) + cleaned public,Full 5-fold,0.837861,0.83892,0.83886,-0.00006
+13,S-15,2026-12-27,Own,v4,P-10 own models + X-71 (GPT-2),Full 5-fold,0.837654,0.83891,0.83879,-0.00012
+14,S-16,2026-12-27,Own,v4,M3 generative only (X-63/64/71/72 3 folds),Partial OOF (3f),0.837811,0.83891,0.83884,-0.00007
+15,S-17,2026-12-27,Public-assisted,v4,M2 0.9 P-10 + 0.1 X-72 (4 folds),Partial OOF (4f),0.838114,0.83895,0.83891,-0.00004
+16,S-19,2026-12-27,Own,v4,P-11 own (37 own models incl X-71 X-72 ridge 1e-4),Full 5-fold,0.837714,0.83896,0.83888,-0.00008
+17,S-20,2026-12-28,Public-assisted,v5,P-11 all (P-10 + X-72 5 folds + public),Full 5-fold,0.837879,0.83894,0.83890,-0.00004
+18,S-21,2026-12-28,Public-assisted,v5,P-530-P-513-u4 (Track P 395 members GEN7),Full 5-fold,0.837900,0.83896,0.83895,-0.00001
+19,S-22,2026-12-28,Public-assisted,v5,P-530-t-mix-gpt (0.8 P-513-u6 + 0.1 X-71 + 0.1 X-72),Full 5-fold,0.837883,0.83897,0.83895,-0.00002
+20,S-23,2026-12-28,Public-assisted,v5,P-531-p-to-nets (0.88 P-513-u6 + 0.12 3 nets),Full 5-fold,0.837876,0.83896,0.83892,-0.00004
+21,S-27,2026-12-28,Own,v5,P-530-o-sub-1 (own subset stack),Full 5-fold,0.837716,0.83892,0.83888,-0.00004
+22,S-38,2026-12-29,Own,v6,X-550 own_a (0.9 P-11 own + 0.1 GPT-2 5005 2f),Mixed (partial OOF),,0.83894,0.83890,-0.00004
+23,S-24,2026-12-29,Public-assisted,v5,P-531-p-to-halnet (0.84 P-513-u6 + 0.16 HALNet),Full 5-fold,0.837873,0.83895,0.83892,-0.00003
+24,S-28,2026-12-29,Own,v5,P-530-o-mix-half (0.5 own + 0.5 X-290),Full 5-fold,0.837716,0.83894,0.83887,-0.00007
+25,S-25,2026-12-29,Public-assisted,v5,P-531-p-to-gtfbig (0.84 P-513-u6 + 0.16 gtf),Full 5-fold,0.837870,0.83894,0.83892,-0.00002
+26,S-26,2026-12-29,Public-assisted,v5,P-530-t-authorsB (Track P half public by author),Full 5-fold,0.837863,0.83894,0.83893,-0.00001
+27,S-39,2026-12-30,Public-assisted,v6,X-602-auc-all-half-u6 (Smooth-AUC + P-513-u6),Full 5-fold,0.837900,0.83895,0.83893,-0.00002
+28,S-40,2026-12-30,Own,v6,X-612-x431s9009-own-w10 (0.9 P-11 own + 0.1 s9009),5-fold components (delta +0.000022 logged),,0.83898,0.83891,-0.00007
+29,S-29,2026-12-30,Own,v6,P-530-o-core (own stack of 8 core models),Full 5-fold,0.837707,0.83897,0.83885,-0.00012
+30,S-30,2026-12-30,Own,v6,P-531-o-to-order1 (0.8 P-11 own + 0.2 X-71),Full 5-fold,0.837690,0.83894,0.83884,-0.00010
+31,S-31,2026-12-30,Own,v6,P-531-o-to-nets (0.86 P-11 own + 0.14 3 nets),Full 5-fold,0.837690,0.83894,0.83884,-0.00010
+32,S-45,2026-12-31,Public-assisted,v6,X-602-auc-all-mean (Smooth-AUC mean 4 configs),Full 5-fold,0.837909,0.83893,0.83890,-0.00003
+33,S-46,2026-12-31,Public-assisted,v8,X-FINAL-SUPER-01 (5 raw sources Probit 35/30/15/10/10),Mixed (heuristic weights),,0.83901,0.83898,-0.00003
+34,S-47,2026-12-31,Own,v7,X-470-5orders-own (0.75 P-11 own + 0.25 5 GPT-2 orders),Mixed (full-data),,0.83898,0.83894,-0.00004
+35,S-48,2026-12-31,Public-assisted,v7,X-470-5orders-public (0.75 P-11 pub + 0.25 5 GPT-2 orders),Mixed (full-data),,0.83897,0.83896,-0.00001
+36,S-49,2026-12-31,Own,v7,X-444-2fold-own (0.90 P-11 own + 0.10 DistilGPT2 2f),Mixed (partial OOF),,0.83897,0.83889,-0.00008

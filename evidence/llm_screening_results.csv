@@ -1,0 +1,10 @@
+experiment_id,architecture,hardware,eval_scope,single_oof_auc,delta_or_impact,decision
+X-63,Generative Transformer (split int/dec tokens),Kaggle GPU,5-Fold OOF,0.837280,+0.000265 (own stack P-06->P-07),PASS - core own model
+X-64,"Generative Transformer (split tokens, seed 2002)",Kaggle GPU,5-Fold OOF,0.837305,+0.000035 (P-07->P-09 own),PASS - core own model
+X-71,"GPT-2 Small (2-stage, fixed order 1)",Colab GPU,5-Fold OOF,0.836872,+0.000126 (P-09->P-10 own),PASS - in P-11 own
+X-72,"GPT-2 Small (2-stage, order seed 2002)",Colab GPU,5-Fold OOF,0.836872,+0.000060 (P-10->P-11 own),PASS - in P-11 own
+X-461,"GPT-2 Small (2-stage, order seed 9009)",Kaggle TPU,5-Fold OOF,— (delta logged),"+0.000022 (5/5 folds up, lower95 +0.000009 on P-11 own)",PASS - 10% raw in S-46
+X-470,GPT-2 Small (5 orders: 5005 3f + 4 orders fold-9 full-data),Colab T4,Mixed (3f + full-data),— (full-data),Private 0.83894 (own S-47) / 0.83896 (pub S-48),PASS - 15% raw in S-46
+X-444,"DistilGPT2 (6 layers, 2x faster, seed 8008)",Colab T4,"2-Fold OOF (f0, f1)","0.837132 (f0: 0.836981, f1: 0.837282)","+0.0000235 avg on P-11 own (f0 +2.9e-5, f1 +1.8e-5)",PASS - 10% raw in S-46
+X-446,"Pythia-70m (2-stage, seed 8008)",Colab T4,Fold-0 Gate,0.829104,-0.000062 on P-11 own,FAIL - stopped after Fold 0
+X-445,GPT-2 Medium (355M),Colab T4,Not run,—,Time/GPU budget limit on T4 (covered by Branch 2 on A100),DEFERRED - resource limit

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440">
+<rect width="820" height="440" fill="#ffffff" rx="8"/>
+<text x="410.0" y="26" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#111827">Quantitative EDA: Observed Attrition Rate by Feature Interval (N = 699,689)</text>
+<text x="410.0" y="43" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">Half-open intervals [a, b); dashed vertical line marks global prevalence (17.79%)</text>
+<line x1="185.0" y1="55" x2="185.0" y2="395" stroke="#e5e7eb" stroke-width="1"/>
+<text x="185.0" y="413" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0%</text>
+<line x1="319.1" y1="55" x2="319.1" y2="395" stroke="#e5e7eb" stroke-width="1"/>
+<text x="319.1" y="413" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">20%</text>
+<line x1="453.2" y1="55" x2="453.2" y2="395" stroke="#e5e7eb" stroke-width="1"/>
+<text x="453.2" y="413" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">40%</text>
+<line x1="587.4" y1="55" x2="587.4" y2="395" stroke="#e5e7eb" stroke-width="1"/>
+<text x="587.4" y="413" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">60%</text>
+<line x1="721.5" y1="55" x2="721.5" y2="395" stroke="#e5e7eb" stroke-width="1"/>
+<text x="721.5" y="413" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">80%</text>
+<line x1="304.3" y1="55" x2="304.3" y2="395" stroke="#111827" stroke-dasharray="4,4" stroke-width="1.4"/>
+<text x="175" y="72.6" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Engagement &lt; 3.0</text>
+<rect x="185" y="59.0" width="513.7" height="18.2" fill="#2563eb" rx="3"/>
+<text x="704.7" y="72.6" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">76.60%</text>
+<text x="175" y="98.8" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Engagement [3.0, 5.0)</text>
+<rect x="185" y="85.2" width="344.6" height="18.2" fill="#3b82f6" rx="3"/>
+<text x="535.6" y="98.8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">51.39%</text>
+<text x="175" y="124.9" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Engagement [5.0, 7.0)</text>
+<rect x="185" y="111.3" width="143.2" height="18.2" fill="#60a5fa" rx="3"/>
+<text x="334.2" y="124.9" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">21.35%</text>
+<text x="175" y="151.1" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Engagement &gt;= 8.5</text>
+<rect x="185" y="137.5" width="9.9" height="18.2" fill="#93c5fd" rx="3"/>
+<text x="200.9" y="151.1" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">1.47%</text>
+<text x="175" y="177.2" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Burnout &gt;= 8.5</text>
+<rect x="185" y="163.6" width="491.7" height="18.2" fill="#dc2626" rx="3"/>
+<text x="682.7" y="177.2" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">73.33%</text>
+<text x="175" y="203.4" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Burnout [7.0, 8.5)</text>
+<rect x="185" y="189.8" width="448.1" height="18.2" fill="#ef4444" rx="3"/>
+<text x="639.1" y="203.4" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">66.82%</text>
+<text x="175" y="229.5" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Burnout [5.0, 7.0)</text>
+<rect x="185" y="215.9" width="278.0" height="18.2" fill="#f87171" rx="3"/>
+<text x="469.0" y="229.5" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">41.45%</text>
+<text x="175" y="255.7" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Burnout &lt; 3.0</text>
+<rect x="185" y="242.1" width="19.8" height="18.2" fill="#fca5a5" rx="3"/>
+<text x="210.8" y="255.7" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">2.96%</text>
+<text x="175" y="281.8" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Overtime &gt;= 15h</text>
+<rect x="185" y="268.2" width="333.1" height="18.2" fill="#d97706" rx="3"/>
+<text x="524.1" y="281.8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">49.68%</text>
+<text x="175" y="308.0" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Overtime [0, 2)h</text>
+<rect x="185" y="294.4" width="40.2" height="18.2" fill="#fcd34d" rx="3"/>
+<text x="231.2" y="308.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">5.99%</text>
+<text x="175" y="334.1" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Work Mode: Onsite</text>
+<rect x="185" y="320.5" width="159.5" height="18.2" fill="#7c3aed" rx="3"/>
+<text x="350.5" y="334.1" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">23.79%</text>
+<text x="175" y="360.3" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Work Mode: Hybrid</text>
+<rect x="185" y="346.7" width="114.7" height="18.2" fill="#a78bfa" rx="3"/>
+<text x="305.7" y="360.3" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">17.11%</text>
+<text x="175" y="386.4" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2937">Work Mode: Remote</text>
+<rect x="185" y="372.8" width="75.5" height="18.2" fill="#c4b5fd" rx="3"/>
+<text x="266.5" y="386.4" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">11.26%</text>
+</svg>

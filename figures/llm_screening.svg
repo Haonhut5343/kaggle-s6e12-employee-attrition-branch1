@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320">
+<rect width="860" height="320" fill="#ffffff" rx="8"/>
+<text x="430.0" y="26" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#111827">Generative Tabular &amp; Causal LLM Architecture Screening (Branch 1)</text>
+<text x="430.0" y="43" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">Explicitly separates full 5-Fold OOF (green), 2-Fold PASS (blue), and Fold-0 FAIL gate (red)</text>
+<line x1="277.2" y1="55" x2="277.2" y2="270" stroke="#e5e7eb" stroke-width="1"/>
+<text x="277.2" y="288" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0.829</text>
+<line x1="361.5" y1="55" x2="361.5" y2="270" stroke="#e5e7eb" stroke-width="1"/>
+<text x="361.5" y="288" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0.831</text>
+<line x1="445.8" y1="55" x2="445.8" y2="270" stroke="#e5e7eb" stroke-width="1"/>
+<text x="445.8" y="288" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0.833</text>
+<line x1="530.1" y1="55" x2="530.1" y2="270" stroke="#e5e7eb" stroke-width="1"/>
+<text x="530.1" y="288" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0.835</text>
+<line x1="614.4" y1="55" x2="614.4" y2="270" stroke="#e5e7eb" stroke-width="1"/>
+<text x="614.4" y="288" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4b5563">0.837</text>
+<text x="223" y="76.9" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2937">X-64 GenTF Split Tokens (s2002)</text>
+<line x1="235" y1="72.9" x2="627.3" y2="72.9" stroke="#059669" stroke-width="2.4" opacity="0.55"/>
+<circle cx="627.3" cy="72.9" r="6" fill="#059669"/>
+<text x="637.3" y="76.9" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#059669">0.837305 (5-Fold OOF)</text>
+<text x="223" y="112.8" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2937">X-63 GenTF Split Tokens</text>
+<line x1="235" y1="108.8" x2="626.2" y2="108.8" stroke="#059669" stroke-width="2.4" opacity="0.55"/>
+<circle cx="626.2" cy="108.8" r="6" fill="#059669"/>
+<text x="636.2" y="112.8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#059669">0.837280 (5-Fold OOF)</text>
+<text x="223" y="148.6" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2937">X-444 DistilGPT2 (6L, 2x faster)</text>
+<line x1="235" y1="144.6" x2="620.0" y2="144.6" stroke="#2563eb" stroke-width="2.4" opacity="0.55"/>
+<circle cx="620.0" cy="144.6" r="6" fill="#2563eb"/>
+<text x="630.0" y="148.6" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb">0.837132 (2-Fold PASS (+2.35e-5 own))</text>
+<text x="223" y="184.4" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2937">X-71 GPT-2 Small (order 1)</text>
+<line x1="235" y1="180.4" x2="609.0" y2="180.4" stroke="#059669" stroke-width="2.4" opacity="0.55"/>
+<circle cx="609.0" cy="180.4" r="6" fill="#059669"/>
+<text x="619.0" y="184.4" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#059669">0.836872 (5-Fold OOF)</text>
+<text x="223" y="220.2" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2937">X-72 GPT-2 Small (order s2002)</text>
+<line x1="235" y1="216.2" x2="609.0" y2="216.2" stroke="#059669" stroke-width="2.4" opacity="0.55"/>
+<circle cx="609.0" cy="216.2" r="6" fill="#059669"/>
+<text x="619.0" y="220.2" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#059669">0.836872 (5-Fold OOF)</text>
+<text x="223" y="256.1" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2937">X-446 Pythia-70m (Fold-0 Gate)</text>
+<line x1="235" y1="252.1" x2="281.5" y2="252.1" stroke="#dc2626" stroke-width="2.4" opacity="0.55"/>
+<circle cx="281.5" cy="252.1" r="6" fill="#dc2626"/>
+<text x="291.5" y="256.1" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#dc2626">0.829104 (Fold-0 FAIL (-6.2e-5 own))</text>
+</svg>
