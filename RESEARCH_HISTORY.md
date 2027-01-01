@@ -3,7 +3,7 @@
 > **Tác giả:** Lê Nhựt Hào (`25520502`, Kaggle: `mytivi268`) — Nhánh 1, Nhóm 30  
 > **Môn học:** Lập trình Python cho Máy học (CS116) — Khoa Khoa học Máy tính, Trường Đại học Công nghệ Thông tin (UIT – ĐHQG TP.HCM)  
 > **Kết quả chính thức:** Private ROC AUC **`0.83898`** — **Hạng `82 / 3,525`** (**Top `2.33%`**, ▲ `509` hạng so với Public LB)  
-> **Nguyên tắc biên tập:** Mọi con số đều đối chiếu từ bằng chứng thực nghiệm trong [`evidence/`](evidence/) và mã nguồn trong [`src/`](src/). Tài liệu tách bạch rõ **(a) Quyết định trước khi đóng cuộc thi** (dựa trên OOF, giả thuyết, tương quan và giới hạn tài nguyên) với **(b) Đánh giá hậu kiểm sau khi mở Private LB** — tuyệt đối không dùng điểm Private để hợp lý hóa ngược các quyết định đã đưa ra.
+> **Nguyên tắc biên tập:** Mọi con số đều đối chiếu từ bằng chứng thực nghiệm trong [`evidence/`](evidence/), notebook hợp nhất [`CS116_Nhom30_Nhanh1_S6E12_Full_S46_Pipeline.ipynb`](CS116_Nhom30_Nhanh1_S6E12_Full_S46_Pipeline.ipynb), mã nguồn gốc [`original_code/`](original_code/) và mã nguồn tiêu biểu trong [`src/`](src/). Tài liệu tách bạch rõ **(a) Quyết định trước khi đóng cuộc thi** (dựa trên OOF, giả thuyết, tương quan và giới hạn tài nguyên) với **(b) Đánh giá hậu kiểm sau khi mở Private LB** — tuyệt đối không dùng điểm Private để hợp lý hóa ngược các quyết định đã đưa ra.
 
 ---
 
@@ -64,14 +64,15 @@
 
 ## Chương 4. Phát triển hệ thống 37 mô hình tự huấn luyện và P-11 own
 
-- **Giả thuyết:** Khi một họ mô hình bão hòa, việc kết hợp nhiều họ có bản chất toán học khác nhau (GBDT, Linear/GLM/AODE, Neural/TabM/Evidence, Generative Transformer và Pretrained GPT-2) thông qua một meta-stacker tuyến tính điều chuẩn L2 trên thang điểm chuẩn tắc theo fold sẽ giảm phương sai và đẩy trần OOF lên rõ rệt.
-- **Phân nhóm 37 mô hình tự huấn luyện (chi tiết tại [`evidence/own_model_inventory.csv`](evidence/own_model_inventory.csv)):**
-  1. *GBDT / Tree-based (`11` mô hình):* từ `lgb_raw_b5` (`0.835971`) đến `x23_glmstart_nocounts_b5f10` (`0.836921`) và `x69_trees_evidence_split_b5` (`0.837305`).
-  2. *Linear / GLM / AODE (`4` mô hình):* `X12_LinTE_b5`, `x27_linear_from_start_b5f10` (`0.836762`), `x33_hierarchical_b5`, `x36_aode_glmstart_b5`.
-  3. *Neural / MLP / TabM / Evidence (`10` mô hình):* từ `x28_mlp_from_start_b5f10` (`0.836090`) đến `x67_mlp_evidence_split_b5` (`0.837305`).
-  4. *Generative Tabular Transformer tự xây (`10` mô hình):* tiến hóa từ `x30_gentf` (`0.834003`) → `x55_gentf_4seeds` (`0.836040`) → `x63_gentf_split` (`0.837280`) và `x63_gentf_split_s2002` (`0.837305`).
-  5. *Pretrained GPT-2 Small (`2` mô hình):* `x71_gpt2_fixed_order` (`0.836872`) và `x71_gpt2_fixed_order_s2002` (`0.836872`).
-- **Kiến trúc `P-11 own` ([`src/p11_own_stack.py`](src/p11_own_stack.py), [`X_FINAL_SUPER_01_pipeline.py`](X_FINAL_SUPER_01_pipeline.py)):**
+- **Giả thuyết:** Khi một họ mô hình bão hòa, việc kết hợp nhiều họ có bản chất toán học khác nhau (GBDT tầng 1 gồm biến thể lá tuyến tính và hybrid AODE, mạng nơ-ron bảng, mô hình tầng 2 trên Field Evidence, Generative Transformer và Pretrained GPT-2) thông qua một meta-stacker tuyến tính điều chuẩn L2 trên thang điểm chuẩn tắc theo fold sẽ giảm phương sai và đẩy trần OOF lên rõ rệt.
+- **Phân nhóm 37 mô hình tự huấn luyện từ 35 tệp mã nguồn (đối chiếu trực tiếp từ mã nguồn gốc tại [`original_code/models/`](original_code/models/) và bảng [`evidence/own_model_inventory.csv`](evidence/own_model_inventory.csv)):**
+  1. *GBDT tầng 1 (`14` mô hình, `14` tệp):* `10` GBDT tiêu chuẩn (LightGBM, XGBoost, CatBoost: từ `lgb_raw_b5` `0.835971` đến `x23_glmstart_nocounts_b5f10` `0.836921`), `1` LightGBM hierarchical TE (`x33_hierarchical_b5`, `0.836693`), `2` LightGBM `linear_tree=True` (`X12_LinTE_b5` `0.836515`, `x27_linear_from_start_b5f10` `0.836762`), và `1` Hybrid AODE + LightGBM (`x36_aode_glmstart_b5`, `0.836296`).
+  2. *Mạng nơ-ron bảng tầng 1 (`3` mô hình, `3` tệp):* `x28_mlp_from_start_b5f10` (PyTorch MLP, `0.836090`), `x35_tokens_from_start_b5` (PyTorch Token Net, `0.836116`), `x38_tabm_ple` (PyTorch TabM-PLE, `0.836339`).
+  3. *Generative Tabular Transformer tầng 1 (`10` mô hình, `9` tệp):* tiến hóa từ `x30_gentf` (`0.834003`) → `x55_gentf_4seeds` (`0.836040`) → `x63_gentf_split` (`0.837280`) và `x63_gentf_split_s2002` (`0.837305`, chạy 2 seed trên `x63.py`). *(Ngoài `P-11`: `x44.py` là nút phụ thuộc chuyển tiếp sinh `x44_gentf_ft_fields.npz`.)*
+  4. *Mô hình tầng 2 trên Field Evidence (`8` mô hình, `8` tệp):* `4` PyTorch MLP (`x51`, `x56`, `x60`, `x67_mlp_evidence_split_b5` `0.837305`), `2` LightGBM (`x50_field_evidence` `0.836601`, `x69_trees_evidence_split_b5` `0.837305`), và `2` Hồi quy Logistic đa thức bậc 2 (`x53_evidence_poly2` `0.836494`, `x68_evidence_poly2_split` `0.837056`).
+  5. *Pretrained GPT-2 Small (`2` mô hình, `1` tệp `x71.py` × 2 seed):* `x71_gpt2_fixed_order` (`0.836872`) và `x71_gpt2_fixed_order_s2002` (`0.836872`).
+  *(Gom thuần theo họ thuật toán lõi: `16` GBDT/cây, `7` mạng nơ-ron PyTorch dạng bảng, `2` hồi quy Logistic bậc 2, `10` Generative Transformer và `2` Pretrained GPT-2 Small. Ngoài ra `x270_bayes_pairs` là thành phần Own thứ 38 cấp cho `X-602`.)*
+- **Kiến trúc `P-11 own` ([`src/p11_own_stack.py`](src/p11_own_stack.py), [`original_code/public/robust.py`](original_code/public/robust.py), [`CS116_Nhom30_Nhanh1_S6E12_Full_S46_Pipeline.ipynb`](CS116_Nhom30_Nhanh1_S6E12_Full_S46_Pipeline.ipynb)):**
   - Đầu vào: ma trận $Z \in \mathbb{R}^{699,689 \times 37}$, mỗi cột chuẩn hóa Probit (normal scores) độc lập bên trong từng fold (`--fold-norm`).
   - Hàm mục tiêu: hồi quy Logistic điều chuẩn L2 giải bằng Newton ($\lambda = 10^{-4}$):
     $$\min_{w, b}\; \frac{1}{N}\sum_{i=1}^{N}\Big[\log(1 + e^{z_i^\top w + b}) - y_i(z_i^\top w + b)\Big] + \frac{\lambda}{2}\|w\|_2^2$$
@@ -148,7 +149,7 @@
 ## Chương 10. Hình thành phương án cuối cùng S-46 và S-47
 
 - **Vấn đề thiết kế trước hạn chót ngày 31/12:** Nhóm có 5 lượt nộp cuối cùng và cần kết hợp ưu thế của `X-602` (Smooth Pairwise AUC), `P-11 own` (37 mô hình tự huấn luyện), `X-470` (5 thứ tự GPT-2), `s9009` (GPT-2 TPU) và `X-444` (DistilGPT2 2 fold) **mà không bị cộng lặp nền `P-11 own`** (như nếu lấy trung bình các file CSV đã blend sẵn).
-- **Thiết kế `S-46 X-FINAL-SUPER-01` ([`X_FINAL_SUPER_01_pipeline.py`](X_FINAL_SUPER_01_pipeline.py)):**
+- **Thiết kế `S-46 X-FINAL-SUPER-01` (`s46_blend.py` trong [`CS116_Nhom30_Nhanh1_S6E12_Full_S46_Pipeline.ipynb`](CS116_Nhom30_Nhanh1_S6E12_Full_S46_Pipeline.ipynb)):**
   - Tách riêng **5 luồng dự đoán thô (raw)**, chuẩn hóa Probit trên `N = 299,867` dòng test $z_k = \Phi^{-1}((\text{rank}(p_k) - 0.5)/N)$:
     $$s = 0.35\, z_{\text{X-602}} + 0.30\, z_{\text{P-11 own}} + 0.15\, z_{\text{X-470 raw (5 ord)}} + 0.10\, z_{\text{s9009 raw (5f)}} + 0.10\, z_{\text{X-444 raw (2f)}}, \qquad \hat{p} = \Phi\!\left(\frac{s}{\sigma_s}\right)$$
 
