@@ -1,49 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340">
 <rect width="900" height="340" fill="#ffffff" rx="8"/>
-<text x="450.0" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">Final Ensemble Architecture: S-46 X-FINAL-SUPER-01 (Private 0.83898 | Rank 82/3,525)</text>
-<text x="450.0" y="46" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">5 raw prediction streams (no double-counting of P-11 own) combined via Probit Rank Transform (N = 299,867)</text>
+<text x="450.0" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">Tổ hợp cuối S-46 X-FINAL-SUPER-01 (Private 0.83898 | Hạng 82/3,525)</text>
+<text x="450.0" y="46" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">5 raw prediction streams (no double-counting of P-11 own) combined via Probit Hạng Transform (N = 299,867)</text>
 <rect x="25" y="70" width="360" height="42" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6" rx="6"/>
 <text x="37" y="88" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-602 Smooth Pairwise AUC</text>
-<text x="37" y="103" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">38 own + 348 clean pub + 10 extra | 4 FFT configs</text>
+<text x="37" y="103" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">38 tự huấn luyện + 348 đã lọc + 10 bổ sung | 4 FFT</text>
 <rect x="335" y="79" width="42" height="24" fill="#2563eb" rx="4"/>
 <text x="356" y="95" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">35%</text>
 <line x1="385" y1="91" x2="475" y2="195" stroke="#2563eb" stroke-width="1.8" opacity="0.75"/>
 <rect x="25" y="122" width="360" height="42" fill="#ecfdf5" stroke="#059669" stroke-width="1.6" rx="6"/>
-<text x="37" y="140" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">P-11 own (100% Self-Trained)</text>
-<text x="37" y="155" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">37 own models across 5 families | Ridge Newton</text>
+<text x="37" y="140" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">P-11 own (100% tự huấn luyện)</text>
+<text x="37" y="155" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">37 mô hình thuộc 5 họ | Ridge Newton</text>
 <rect x="335" y="131" width="42" height="24" fill="#059669" rx="4"/>
 <text x="356" y="147" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">30%</text>
 <line x1="385" y1="143" x2="475" y2="195" stroke="#059669" stroke-width="1.8" opacity="0.75"/>
 <rect x="25" y="174" width="360" height="42" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" rx="6"/>
-<text x="37" y="192" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-470 Raw GPT-2 (5 Orders)</text>
-<text x="37" y="207" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5005 (3f) + 4 full-data orders on Colab T4</text>
+<text x="37" y="192" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-470 GPT-2 gốc (5 thứ tự)</text>
+<text x="37" y="207" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5005 (3 fold) + 4 thứ tự dùng toàn bộ dữ liệu</text>
 <rect x="335" y="183" width="42" height="24" fill="#d97706" rx="4"/>
 <text x="356" y="199" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">15%</text>
 <line x1="385" y1="195" x2="475" y2="195" stroke="#d97706" stroke-width="1.8" opacity="0.75"/>
 <rect x="25" y="226" width="360" height="42" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
-<text x="37" y="244" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-461 Raw GPT-2 s9009 (TPU)</text>
-<text x="37" y="259" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5-fold GPT-2 order s9009 (+2.2e-5, 5/5 folds up)</text>
+<text x="37" y="244" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-461 GPT-2 gốc s9009 (TPU)</text>
+<text x="37" y="259" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">GPT-2 s9009 (+2.2e-5, tăng ở cả 5 fold)</text>
 <rect x="335" y="235" width="42" height="24" fill="#7c3aed" rx="4"/>
 <text x="356" y="251" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">10%</text>
 <line x1="385" y1="247" x2="475" y2="195" stroke="#7c3aed" stroke-width="1.8" opacity="0.75"/>
 <rect x="25" y="278" width="360" height="42" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" rx="6"/>
-<text x="37" y="296" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-444 Raw DistilGPT2 (2f)</text>
-<text x="37" y="311" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">6-layer distilled LM (+2.35e-5 avg on P-11 own)</text>
+<text x="37" y="296" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111827">X-444 DistilGPT2 gốc (2 fold)</text>
+<text x="37" y="311" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">6 tầng (tăng trung bình 2.35e-5 trên P-11 own)</text>
 <rect x="335" y="287" width="42" height="24" fill="#dc2626" rx="4"/>
 <text x="356" y="303" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">10%</text>
 <line x1="385" y1="299" x2="475" y2="195" stroke="#dc2626" stroke-width="1.8" opacity="0.75"/>
 <rect x="475" y="135" width="190" height="120" fill="#f8fafc" stroke="#334155" stroke-width="1.8" rx="8"/>
-<text x="570" y="162" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">Probit Rank Blend</text>
+<text x="570" y="162" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">Probit Hạng Blend</text>
 <text x="570" y="184" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">z_k = Phi^-1((rank-0.5)/N)</text>
 <text x="570" y="204" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">s = sum(w_k * z_k)</text>
 <text x="570" y="224" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">p_hat = Phi(s / std(s))</text>
-<text x="570" y="243" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b">Heuristic weights (ranking score)</text>
+<text x="570" y="243" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b">Trọng số theo kinh nghiệm</text>
 <line x1="665" y1="195" x2="705" y2="195" stroke="#0f172a" stroke-width="2.2"/>
 <polygon points="705,190 715,195 705,200" fill="#0f172a"/>
 <rect x="715" y="130" width="165" height="130" fill="#fef2f2" stroke="#b91c1c" stroke-width="2" rx="8"/>
-<text x="797" y="156" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">S-46 Final Output</text>
+<text x="797" y="156" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">Kết quả S-46</text>
 <text x="797" y="180" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">Private: 0.83898</text>
 <text x="797" y="200" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2937">Public: 0.83901</text>
-<text x="797" y="220" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#047857" font-weight="600">Rank 82 / 3,525</text>
+<text x="797" y="220" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#047857" font-weight="600">Hạng 82 / 3,525</text>
 <text x="797" y="238" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#4b5563">Top 2.33% (+509)</text>
 </svg>
