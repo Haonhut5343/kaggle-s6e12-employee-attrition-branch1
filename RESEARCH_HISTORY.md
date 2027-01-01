@@ -192,6 +192,3 @@ Toàn bộ `36` bài nộp của `mytivi268` được trích xuất trực tiế
 2. **Đa dạng bản chất toán học vượt trội tinh chỉnh đơn lẻ:** Kết hợp $P(y \mid x)$ với $P(x \mid y)$ đa thứ tự cột và kiến trúc nhẹ hơn (DistilGPT2) tạo độ ổn định cao hơn nhiều so với tối ưu sâu một họ cây.
 3. **Cổng sàng lọc định lượng tiết kiệm tài nguyên:** Áp ngưỡng Fold-0/2-Fold (`X-446` vs `X-444`) và đo tương quan Spearman (`X-602` vs `X-605` = `0.9999`) giúp dừng sớm hướng kém hiệu quả và tránh lãng phí slot nộp bài.
 4. **Kỷ luật CV sạch là tấm khiên trước Private Shakeup:** Nhất quán giữ 5-Fold Stratified CV và lọc sạch nguồn public giúp độ lệch `Priv − Pub` chỉ còn `-0.00003`.
-
-### Vai trò cá nhân và công cụ hỗ trợ
-Trong quá trình thực hiện đồ án, cá nhân chịu trách nhiệm định hướng bài toán, đặt giả thuyết, kiểm định quyết định, giám sát tài nguyên GPU/TPU/Kaggle và chịu trách nhiệm học thuật toàn bộ kết quả; các công cụ AI hỗ trợ được sử dụng để tăng tốc lập trình thử nghiệm, tự động hóa kiểm toán tệp và rà soát tính nhất quán thống kê dưới sự kiểm duyệt trực tiếp.
